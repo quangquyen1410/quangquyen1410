@@ -1,28 +1,28 @@
-# 👋 Hi, I'm Quyen
+# 👋 Hi, I'm Quyen Nguyen
 
-Frontend-focused developer with nearly 6 years building scalable, high-performance web applications.  
-I enjoy clean architecture, performance optimization, and mentoring juniors.
+**Senior Frontend Engineer** based in Hanoi, Vietnam, with 6+ years of experience building CMS-integrated platforms, AI-powered editorial tools, internal business applications, and high-performance web products.
 
-## ⚡ Tech stack
-- **Frontend:** React, Vue, Next.js, Nuxt.js, TypeScript, Tailwind CSS, TanStack Query, SWR, MUI, Vuetify, Quasar
-- **Backend:** Node.js, NestJS, C#.NET
-- **Database:** PostgreSQL, SQL Server, MongoDB
-- **DevOps & Tools:** GitHub Actions, Docker, Azure DevOps, REST API, GraphQL
+I specialize in **React, Next.js, Vue, Nuxt.js, and TypeScript**, with a strong focus on frontend architecture, reusable systems, performance, accessibility, and maintainable product experiences.
 
-## 🧩 Recent work
-- Built AI-powered modules, internal CMS tools, and page builders for enterprise clients (React, Vue, Next.js)
-- Designed reusable templates and component libraries to speed up new projects
-- Optimized website performance (achieved Lighthouse scores 90–100)
-- Solo-developed a fullstack movie website with Nuxt.js + NestJS (crawler, SEO, CI/CD)
+## What I work on
 
-## 🌱 Currently learning
-- Deeper Node.js architecture & design patterns
-- Improving English communication for global remote teams
+- **Frontend platforms and architecture** — reusable project foundations, component systems, typed data flows, routing, localization, and shared frontend packages.
+- **CMS and editorial products** — Optimizely CMS integrations, GraphQL-driven rendering, editor workflows, preview experiences, SEO tooling, and AI-assisted content features.
+- **Complex product interfaces** — analytics dashboards, admin applications, data-heavy workflows, forms, tables, filtering, permissions, and responsive UI.
+- **Engineering quality** — code reviews, refactoring, accessibility, performance optimization, automated testing, CI/CD, and technical documentation.
 
-## 🚀 Open to
-- Remote frontend / fullstack positions (part-time or full-time)
-- Collaborating on open source tools, templates, or starter kits
+## Core technologies
 
-## 📫 Contact
+**Frontend:** React, Next.js, Vue, Nuxt.js, TypeScript, JavaScript, Tailwind CSS, MUI, Vuetify  
+**Data and state:** GraphQL, REST APIs, TanStack Query, SWR, Redux, Pinia, React Hook Form  
+**Backend:** Node.js, NestJS, C# / .NET  
+**Platforms and tools:** Optimizely CMS, Vite, Webpack, Playwright, GitHub Actions, Azure DevOps, Docker
+
+## About my GitHub
+
+Most of my production work is hosted in private repositories because it belongs to client and enterprise projects. This profile will gradually include selected public work and technical case studies that I can share openly.
+
+## Contact
+
 - [LinkedIn](https://www.linkedin.com/in/quyen-nguyen-dev)
-- Email: quangquyen1410@gmail.com
+- [Email](mailto:quangquyen1410@gmail.com)
