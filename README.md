@@ -1,6 +1,6 @@
 # 👋 Hi, I'm Quyen Nguyen
 
-**Senior Frontend Engineer** based in Hanoi, Vietnam, with 6+ years of experience building CMS-integrated platforms, AI-powered editorial tools, internal business applications, and high-performance web products.
+**Senior Frontend Engineer** based in Hanoi, Vietnam, with 7+ years of experience building CMS-integrated platforms, AI-powered editorial tools, internal business applications, and high-performance web products.
 
 I specialize in **React, Next.js, Vue, Nuxt.js, and TypeScript**, with a strong focus on frontend architecture, reusable systems, performance, accessibility, and maintainable product experiences.
 
